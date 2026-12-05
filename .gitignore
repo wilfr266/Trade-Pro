@@ -48,3 +48,8 @@ app.*.map.json
 # Supabase CLI (état local de link)
 /supabase/.temp/
 /supabase/.branches/
+
+# Outil local Concord
+/.concord/
+*.concord.db
+
