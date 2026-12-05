@@ -1,0 +1,1396 @@
+{
+ "audit_logs": [
+  {
+   "name": "id",
+   "type": "uuid"
+  },
+  {
+   "name": "owner_id",
+   "type": "uuid"
+  },
+  {
+   "name": "actor_id",
+   "type": "uuid"
+  },
+  {
+   "name": "action",
+   "type": "text"
+  },
+  {
+   "name": "entity_type",
+   "type": "text"
+  },
+  {
+   "name": "entity_id",
+   "type": "uuid"
+  },
+  {
+   "name": "operation_id",
+   "type": "uuid"
+  },
+  {
+   "name": "details",
+   "type": "jsonb"
+  },
+  {
+   "name": "created_at",
+   "type": "timestamp with time zone"
+  }
+ ],
+ "business_settings": [
+  {
+   "name": "id",
+   "type": "uuid"
+  },
+  {
+   "name": "owner_id",
+   "type": "uuid"
+  },
+  {
+   "name": "business_name",
+   "type": "text"
+  },
+  {
+   "name": "contact_email",
+   "type": "text"
+  },
+  {
+   "name": "phone",
+   "type": "text"
+  },
+  {
+   "name": "address",
+   "type": "text"
+  },
+  {
+   "name": "locality",
+   "type": "text"
+  },
+  {
+   "name": "currency_code",
+   "type": "text"
+  },
+  {
+   "name": "locale",
+   "type": "text"
+  },
+  {
+   "name": "timezone",
+   "type": "text"
+  },
+  {
+   "name": "allow_negative_stock",
+   "type": "boolean"
+  },
+  {
+   "name": "default_low_stock_threshold",
+   "type": "numeric(18,3)"
+  },
+  {
+   "name": "created_at",
+   "type": "timestamp with time zone"
+  },
+  {
+   "name": "updated_at",
+   "type": "timestamp with time zone"
+  },
+  {
+   "name": "payment_reminder_days",
+   "type": "smallint"
+  }
+ ],
+ "customers": [
+  {
+   "name": "id",
+   "type": "uuid"
+  },
+  {
+   "name": "owner_id",
+   "type": "uuid"
+  },
+  {
+   "name": "name",
+   "type": "text"
+  },
+  {
+   "name": "phone",
+   "type": "text"
+  },
+  {
+   "name": "email",
+   "type": "text"
+  },
+  {
+   "name": "address",
+   "type": "text"
+  },
+  {
+   "name": "locality",
+   "type": "text"
+  },
+  {
+   "name": "notes",
+   "type": "text"
+  },
+  {
+   "name": "is_active",
+   "type": "boolean"
+  },
+  {
+   "name": "created_at",
+   "type": "timestamp with time zone"
+  },
+  {
+   "name": "updated_at",
+   "type": "timestamp with time zone"
+  },
+  {
+   "name": "deleted_at",
+   "type": "timestamp with time zone"
+  }
+ ],
+ "document_sequences": [
+  {
+   "name": "id",
+   "type": "uuid"
+  },
+  {
+   "name": "owner_id",
+   "type": "uuid"
+  },
+  {
+   "name": "document_type",
+   "type": "text"
+  },
+  {
+   "name": "prefix",
+   "type": "text"
+  },
+  {
+   "name": "next_value",
+   "type": "bigint"
+  },
+  {
+   "name": "padding",
+   "type": "smallint"
+  },
+  {
+   "name": "updated_at",
+   "type": "timestamp with time zone"
+  }
+ ],
+ "expense_categories": [
+  {
+   "name": "id",
+   "type": "uuid"
+  },
+  {
+   "name": "owner_id",
+   "type": "uuid"
+  },
+  {
+   "name": "name",
+   "type": "text"
+  },
+  {
+   "name": "is_active",
+   "type": "boolean"
+  },
+  {
+   "name": "created_at",
+   "type": "timestamp with time zone"
+  },
+  {
+   "name": "updated_at",
+   "type": "timestamp with time zone"
+  }
+ ],
+ "expenses": [
+  {
+   "name": "id",
+   "type": "uuid"
+  },
+  {
+   "name": "owner_id",
+   "type": "uuid"
+  },
+  {
+   "name": "category_id",
+   "type": "uuid"
+  },
+  {
+   "name": "label",
+   "type": "text"
+  },
+  {
+   "name": "amount",
+   "type": "numeric(18,2)"
+  },
+  {
+   "name": "expense_date",
+   "type": "date"
+  },
+  {
+   "name": "payment_method",
+   "type": "text"
+  },
+  {
+   "name": "reference",
+   "type": "text"
+  },
+  {
+   "name": "notes",
+   "type": "text"
+  },
+  {
+   "name": "status",
+   "type": "text"
+  },
+  {
+   "name": "cancelled_at",
+   "type": "timestamp with time zone"
+  },
+  {
+   "name": "cancel_reason",
+   "type": "text"
+  },
+  {
+   "name": "created_at",
+   "type": "timestamp with time zone"
+  },
+  {
+   "name": "updated_at",
+   "type": "timestamp with time zone"
+  }
+ ],
+ "inventory_items": [
+  {
+   "name": "id",
+   "type": "uuid"
+  },
+  {
+   "name": "owner_id",
+   "type": "uuid"
+  },
+  {
+   "name": "session_id",
+   "type": "uuid"
+  },
+  {
+   "name": "product_id",
+   "type": "uuid"
+  },
+  {
+   "name": "expected_quantity",
+   "type": "numeric(18,3)"
+  },
+  {
+   "name": "expected_version",
+   "type": "bigint"
+  },
+  {
+   "name": "counted_quantity",
+   "type": "numeric(18,3)"
+  },
+  {
+   "name": "difference",
+   "type": "numeric(18,3)"
+  },
+  {
+   "name": "counted_at",
+   "type": "timestamp with time zone"
+  },
+  {
+   "name": "notes",
+   "type": "text"
+  },
+  {
+   "name": "created_at",
+   "type": "timestamp with time zone"
+  },
+  {
+   "name": "updated_at",
+   "type": "timestamp with time zone"
+  },
+  {
+   "name": "variant_id",
+   "type": "uuid"
+  }
+ ],
+ "inventory_sessions": [
+  {
+   "name": "id",
+   "type": "uuid"
+  },
+  {
+   "name": "owner_id",
+   "type": "uuid"
+  },
+  {
+   "name": "location_id",
+   "type": "uuid"
+  },
+  {
+   "name": "document_number",
+   "type": "text"
+  },
+  {
+   "name": "status",
+   "type": "text"
+  },
+  {
+   "name": "started_at",
+   "type": "timestamp with time zone"
+  },
+  {
+   "name": "validated_at",
+   "type": "timestamp with time zone"
+  },
+  {
+   "name": "notes",
+   "type": "text"
+  },
+  {
+   "name": "created_at",
+   "type": "timestamp with time zone"
+  },
+  {
+   "name": "updated_at",
+   "type": "timestamp with time zone"
+  }
+ ],
+ "order_items": [
+  {
+   "name": "id",
+   "type": "uuid"
+  },
+  {
+   "name": "owner_id",
+   "type": "uuid"
+  },
+  {
+   "name": "order_id",
+   "type": "uuid"
+  },
+  {
+   "name": "product_id",
+   "type": "uuid"
+  },
+  {
+   "name": "variant_id",
+   "type": "uuid"
+  },
+  {
+   "name": "product_name_snapshot",
+   "type": "text"
+  },
+  {
+   "name": "variant_label_snapshot",
+   "type": "text"
+  },
+  {
+   "name": "quantity",
+   "type": "numeric(18,3)"
+  },
+  {
+   "name": "unit_price",
+   "type": "numeric(18,2)"
+  },
+  {
+   "name": "line_total",
+   "type": "numeric(18,2)"
+  },
+  {
+   "name": "created_at",
+   "type": "timestamp with time zone"
+  },
+  {
+   "name": "updated_at",
+   "type": "timestamp with time zone"
+  }
+ ],
+ "orders": [
+  {
+   "name": "id",
+   "type": "uuid"
+  },
+  {
+   "name": "owner_id",
+   "type": "uuid"
+  },
+  {
+   "name": "customer_id",
+   "type": "uuid"
+  },
+  {
+   "name": "document_number",
+   "type": "text"
+  },
+  {
+   "name": "status",
+   "type": "text"
+  },
+  {
+   "name": "order_date",
+   "type": "timestamp with time zone"
+  },
+  {
+   "name": "due_date",
+   "type": "date"
+  },
+  {
+   "name": "subtotal",
+   "type": "numeric(18,2)"
+  },
+  {
+   "name": "discount_amount",
+   "type": "numeric(18,2)"
+  },
+  {
+   "name": "total_amount",
+   "type": "numeric(18,2)"
+  },
+  {
+   "name": "paid_amount",
+   "type": "numeric(18,2)"
+  },
+  {
+   "name": "balance_due",
+   "type": "numeric(18,2)"
+  },
+  {
+   "name": "notes",
+   "type": "text"
+  },
+  {
+   "name": "sale_id",
+   "type": "uuid"
+  },
+  {
+   "name": "delivered_at",
+   "type": "timestamp with time zone"
+  },
+  {
+   "name": "cancelled_at",
+   "type": "timestamp with time zone"
+  },
+  {
+   "name": "cancel_reason",
+   "type": "text"
+  },
+  {
+   "name": "created_at",
+   "type": "timestamp with time zone"
+  },
+  {
+   "name": "updated_at",
+   "type": "timestamp with time zone"
+  }
+ ],
+ "payments": [
+  {
+   "name": "id",
+   "type": "uuid"
+  },
+  {
+   "name": "owner_id",
+   "type": "uuid"
+  },
+  {
+   "name": "purchase_id",
+   "type": "uuid"
+  },
+  {
+   "name": "sale_id",
+   "type": "uuid"
+  },
+  {
+   "name": "sale_return_id",
+   "type": "uuid"
+  },
+  {
+   "name": "payment_type",
+   "type": "text"
+  },
+  {
+   "name": "method",
+   "type": "text"
+  },
+  {
+   "name": "status",
+   "type": "text"
+  },
+  {
+   "name": "amount",
+   "type": "numeric(18,2)"
+  },
+  {
+   "name": "currency_code",
+   "type": "text"
+  },
+  {
+   "name": "reference",
+   "type": "text"
+  },
+  {
+   "name": "reverses_payment_id",
+   "type": "uuid"
+  },
+  {
+   "name": "notes",
+   "type": "text"
+  },
+  {
+   "name": "paid_at",
+   "type": "timestamp with time zone"
+  },
+  {
+   "name": "created_at",
+   "type": "timestamp with time zone"
+  },
+  {
+   "name": "order_id",
+   "type": "uuid"
+  },
+  {
+   "name": "updated_at",
+   "type": "timestamp with time zone"
+  }
+ ],
+ "product_categories": [
+  {
+   "name": "id",
+   "type": "uuid"
+  },
+  {
+   "name": "owner_id",
+   "type": "uuid"
+  },
+  {
+   "name": "parent_id",
+   "type": "uuid"
+  },
+  {
+   "name": "name",
+   "type": "text"
+  },
+  {
+   "name": "description",
+   "type": "text"
+  },
+  {
+   "name": "is_active",
+   "type": "boolean"
+  },
+  {
+   "name": "created_at",
+   "type": "timestamp with time zone"
+  },
+  {
+   "name": "updated_at",
+   "type": "timestamp with time zone"
+  }
+ ],
+ "product_units": [
+  {
+   "name": "id",
+   "type": "uuid"
+  },
+  {
+   "name": "owner_id",
+   "type": "uuid"
+  },
+  {
+   "name": "name",
+   "type": "text"
+  },
+  {
+   "name": "abbreviation",
+   "type": "text"
+  },
+  {
+   "name": "decimal_places",
+   "type": "smallint"
+  },
+  {
+   "name": "is_active",
+   "type": "boolean"
+  },
+  {
+   "name": "created_at",
+   "type": "timestamp with time zone"
+  },
+  {
+   "name": "updated_at",
+   "type": "timestamp with time zone"
+  }
+ ],
+ "product_variants": [
+  {
+   "name": "id",
+   "type": "uuid"
+  },
+  {
+   "name": "owner_id",
+   "type": "uuid"
+  },
+  {
+   "name": "product_id",
+   "type": "uuid"
+  },
+  {
+   "name": "label",
+   "type": "text"
+  },
+  {
+   "name": "is_default",
+   "type": "boolean"
+  },
+  {
+   "name": "sku",
+   "type": "text"
+  },
+  {
+   "name": "barcode",
+   "type": "text"
+  },
+  {
+   "name": "selling_price",
+   "type": "numeric(18,2)"
+  },
+  {
+   "name": "purchase_price",
+   "type": "numeric(18,2)"
+  },
+  {
+   "name": "minimum_stock",
+   "type": "numeric(18,3)"
+  },
+  {
+   "name": "sort_order",
+   "type": "smallint"
+  },
+  {
+   "name": "is_active",
+   "type": "boolean"
+  },
+  {
+   "name": "created_at",
+   "type": "timestamp with time zone"
+  },
+  {
+   "name": "updated_at",
+   "type": "timestamp with time zone"
+  }
+ ],
+ "products": [
+  {
+   "name": "id",
+   "type": "uuid"
+  },
+  {
+   "name": "owner_id",
+   "type": "uuid"
+  },
+  {
+   "name": "category_id",
+   "type": "uuid"
+  },
+  {
+   "name": "unit_id",
+   "type": "uuid"
+  },
+  {
+   "name": "name",
+   "type": "text"
+  },
+  {
+   "name": "sku",
+   "type": "text"
+  },
+  {
+   "name": "barcode",
+   "type": "text"
+  },
+  {
+   "name": "description",
+   "type": "text"
+  },
+  {
+   "name": "purchase_price",
+   "type": "numeric(18,2)"
+  },
+  {
+   "name": "selling_price",
+   "type": "numeric(18,2)"
+  },
+  {
+   "name": "average_cost",
+   "type": "numeric(18,2)"
+  },
+  {
+   "name": "minimum_stock",
+   "type": "numeric(18,3)"
+  },
+  {
+   "name": "image_path",
+   "type": "text"
+  },
+  {
+   "name": "is_active",
+   "type": "boolean"
+  },
+  {
+   "name": "created_at",
+   "type": "timestamp with time zone"
+  },
+  {
+   "name": "updated_at",
+   "type": "timestamp with time zone"
+  },
+  {
+   "name": "deleted_at",
+   "type": "timestamp with time zone"
+  },
+  {
+   "name": "brand",
+   "type": "text"
+  },
+  {
+   "name": "attributes",
+   "type": "jsonb"
+  }
+ ],
+ "profiles": [
+  {
+   "name": "id",
+   "type": "uuid"
+  },
+  {
+   "name": "email",
+   "type": "text"
+  },
+  {
+   "name": "display_name",
+   "type": "text"
+  },
+  {
+   "name": "created_at",
+   "type": "timestamp with time zone"
+  },
+  {
+   "name": "updated_at",
+   "type": "timestamp with time zone"
+  }
+ ],
+ "purchase_items": [
+  {
+   "name": "id",
+   "type": "uuid"
+  },
+  {
+   "name": "owner_id",
+   "type": "uuid"
+  },
+  {
+   "name": "purchase_id",
+   "type": "uuid"
+  },
+  {
+   "name": "product_id",
+   "type": "uuid"
+  },
+  {
+   "name": "product_name_snapshot",
+   "type": "text"
+  },
+  {
+   "name": "sku_snapshot",
+   "type": "text"
+  },
+  {
+   "name": "quantity",
+   "type": "numeric(18,3)"
+  },
+  {
+   "name": "unit_cost",
+   "type": "numeric(18,2)"
+  },
+  {
+   "name": "line_total",
+   "type": "numeric(18,2)"
+  },
+  {
+   "name": "created_at",
+   "type": "timestamp with time zone"
+  },
+  {
+   "name": "updated_at",
+   "type": "timestamp with time zone"
+  },
+  {
+   "name": "variant_id",
+   "type": "uuid"
+  },
+  {
+   "name": "variant_label_snapshot",
+   "type": "text"
+  }
+ ],
+ "purchases": [
+  {
+   "name": "id",
+   "type": "uuid"
+  },
+  {
+   "name": "owner_id",
+   "type": "uuid"
+  },
+  {
+   "name": "supplier_id",
+   "type": "uuid"
+  },
+  {
+   "name": "document_number",
+   "type": "text"
+  },
+  {
+   "name": "status",
+   "type": "text"
+  },
+  {
+   "name": "purchase_date",
+   "type": "timestamp with time zone"
+  },
+  {
+   "name": "subtotal",
+   "type": "numeric(18,2)"
+  },
+  {
+   "name": "discount_amount",
+   "type": "numeric(18,2)"
+  },
+  {
+   "name": "total_amount",
+   "type": "numeric(18,2)"
+  },
+  {
+   "name": "paid_amount",
+   "type": "numeric(18,2)"
+  },
+  {
+   "name": "balance_due",
+   "type": "numeric(18,2)"
+  },
+  {
+   "name": "notes",
+   "type": "text"
+  },
+  {
+   "name": "created_at",
+   "type": "timestamp with time zone"
+  },
+  {
+   "name": "updated_at",
+   "type": "timestamp with time zone"
+  },
+  {
+   "name": "received_at",
+   "type": "timestamp with time zone"
+  },
+  {
+   "name": "cancelled_at",
+   "type": "timestamp with time zone"
+  },
+  {
+   "name": "supplier_name",
+   "type": "text"
+  },
+  {
+   "name": "reference",
+   "type": "text"
+  }
+ ],
+ "sale_items": [
+  {
+   "name": "id",
+   "type": "uuid"
+  },
+  {
+   "name": "owner_id",
+   "type": "uuid"
+  },
+  {
+   "name": "sale_id",
+   "type": "uuid"
+  },
+  {
+   "name": "product_id",
+   "type": "uuid"
+  },
+  {
+   "name": "product_name_snapshot",
+   "type": "text"
+  },
+  {
+   "name": "sku_snapshot",
+   "type": "text"
+  },
+  {
+   "name": "quantity",
+   "type": "numeric(18,3)"
+  },
+  {
+   "name": "unit_price",
+   "type": "numeric(18,2)"
+  },
+  {
+   "name": "unit_cost",
+   "type": "numeric(18,2)"
+  },
+  {
+   "name": "line_total",
+   "type": "numeric(18,2)"
+  },
+  {
+   "name": "created_at",
+   "type": "timestamp with time zone"
+  },
+  {
+   "name": "updated_at",
+   "type": "timestamp with time zone"
+  },
+  {
+   "name": "variant_id",
+   "type": "uuid"
+  },
+  {
+   "name": "variant_label_snapshot",
+   "type": "text"
+  }
+ ],
+ "sale_return_items": [
+  {
+   "name": "id",
+   "type": "uuid"
+  },
+  {
+   "name": "owner_id",
+   "type": "uuid"
+  },
+  {
+   "name": "sale_return_id",
+   "type": "uuid"
+  },
+  {
+   "name": "sale_item_id",
+   "type": "uuid"
+  },
+  {
+   "name": "product_id",
+   "type": "uuid"
+  },
+  {
+   "name": "quantity",
+   "type": "numeric(18,3)"
+  },
+  {
+   "name": "unit_price",
+   "type": "numeric(18,2)"
+  },
+  {
+   "name": "line_total",
+   "type": "numeric(18,2)"
+  },
+  {
+   "name": "created_at",
+   "type": "timestamp with time zone"
+  },
+  {
+   "name": "updated_at",
+   "type": "timestamp with time zone"
+  },
+  {
+   "name": "variant_id",
+   "type": "uuid"
+  }
+ ],
+ "sale_returns": [
+  {
+   "name": "id",
+   "type": "uuid"
+  },
+  {
+   "name": "owner_id",
+   "type": "uuid"
+  },
+  {
+   "name": "sale_id",
+   "type": "uuid"
+  },
+  {
+   "name": "document_number",
+   "type": "text"
+  },
+  {
+   "name": "status",
+   "type": "text"
+  },
+  {
+   "name": "restock",
+   "type": "boolean"
+  },
+  {
+   "name": "reason",
+   "type": "text"
+  },
+  {
+   "name": "total_amount",
+   "type": "numeric(18,2)"
+  },
+  {
+   "name": "created_at",
+   "type": "timestamp with time zone"
+  },
+  {
+   "name": "updated_at",
+   "type": "timestamp with time zone"
+  },
+  {
+   "name": "validated_at",
+   "type": "timestamp with time zone"
+  }
+ ],
+ "sales": [
+  {
+   "name": "id",
+   "type": "uuid"
+  },
+  {
+   "name": "owner_id",
+   "type": "uuid"
+  },
+  {
+   "name": "customer_id",
+   "type": "uuid"
+  },
+  {
+   "name": "document_number",
+   "type": "text"
+  },
+  {
+   "name": "status",
+   "type": "text"
+  },
+  {
+   "name": "sale_date",
+   "type": "timestamp with time zone"
+  },
+  {
+   "name": "subtotal",
+   "type": "numeric(18,2)"
+  },
+  {
+   "name": "discount_amount",
+   "type": "numeric(18,2)"
+  },
+  {
+   "name": "total_amount",
+   "type": "numeric(18,2)"
+  },
+  {
+   "name": "paid_amount",
+   "type": "numeric(18,2)"
+  },
+  {
+   "name": "returned_amount",
+   "type": "numeric(18,2)"
+  },
+  {
+   "name": "balance_due",
+   "type": "numeric(18,2)"
+  },
+  {
+   "name": "credit_balance",
+   "type": "numeric(18,2)"
+  },
+  {
+   "name": "notes",
+   "type": "text"
+  },
+  {
+   "name": "created_at",
+   "type": "timestamp with time zone"
+  },
+  {
+   "name": "updated_at",
+   "type": "timestamp with time zone"
+  },
+  {
+   "name": "validated_at",
+   "type": "timestamp with time zone"
+  },
+  {
+   "name": "cancelled_at",
+   "type": "timestamp with time zone"
+  },
+  {
+   "name": "order_id",
+   "type": "uuid"
+  },
+  {
+   "name": "due_date",
+   "type": "date"
+  },
+  {
+   "name": "cancel_reason",
+   "type": "text"
+  }
+ ],
+ "stock_balances": [
+  {
+   "name": "id",
+   "type": "uuid"
+  },
+  {
+   "name": "owner_id",
+   "type": "uuid"
+  },
+  {
+   "name": "product_id",
+   "type": "uuid"
+  },
+  {
+   "name": "location_id",
+   "type": "uuid"
+  },
+  {
+   "name": "quantity",
+   "type": "numeric(18,3)"
+  },
+  {
+   "name": "average_cost",
+   "type": "numeric(18,2)"
+  },
+  {
+   "name": "version",
+   "type": "bigint"
+  },
+  {
+   "name": "updated_at",
+   "type": "timestamp with time zone"
+  },
+  {
+   "name": "variant_id",
+   "type": "uuid"
+  }
+ ],
+ "stock_locations": [
+  {
+   "name": "id",
+   "type": "uuid"
+  },
+  {
+   "name": "owner_id",
+   "type": "uuid"
+  },
+  {
+   "name": "name",
+   "type": "text"
+  },
+  {
+   "name": "address",
+   "type": "text"
+  },
+  {
+   "name": "is_primary",
+   "type": "boolean"
+  },
+  {
+   "name": "is_active",
+   "type": "boolean"
+  },
+  {
+   "name": "created_at",
+   "type": "timestamp with time zone"
+  },
+  {
+   "name": "updated_at",
+   "type": "timestamp with time zone"
+  }
+ ],
+ "stock_movements": [
+  {
+   "name": "id",
+   "type": "uuid"
+  },
+  {
+   "name": "owner_id",
+   "type": "uuid"
+  },
+  {
+   "name": "product_id",
+   "type": "uuid"
+  },
+  {
+   "name": "location_id",
+   "type": "uuid"
+  },
+  {
+   "name": "movement_type",
+   "type": "text"
+  },
+  {
+   "name": "quantity",
+   "type": "numeric(18,3)"
+  },
+  {
+   "name": "unit_cost",
+   "type": "numeric(18,2)"
+  },
+  {
+   "name": "total_cost",
+   "type": "numeric(18,2)"
+  },
+  {
+   "name": "quantity_before",
+   "type": "numeric(18,3)"
+  },
+  {
+   "name": "quantity_after",
+   "type": "numeric(18,3)"
+  },
+  {
+   "name": "reference_type",
+   "type": "text"
+  },
+  {
+   "name": "reference_id",
+   "type": "uuid"
+  },
+  {
+   "name": "idempotency_key",
+   "type": "text"
+  },
+  {
+   "name": "notes",
+   "type": "text"
+  },
+  {
+   "name": "occurred_at",
+   "type": "timestamp with time zone"
+  },
+  {
+   "name": "created_at",
+   "type": "timestamp with time zone"
+  },
+  {
+   "name": "variant_id",
+   "type": "uuid"
+  },
+  {
+   "name": "operation_id",
+   "type": "uuid"
+  },
+  {
+   "name": "reference_label",
+   "type": "text"
+  }
+ ],
+ "suppliers": [
+  {
+   "name": "id",
+   "type": "uuid"
+  },
+  {
+   "name": "owner_id",
+   "type": "uuid"
+  },
+  {
+   "name": "name",
+   "type": "text"
+  },
+  {
+   "name": "phone",
+   "type": "text"
+  },
+  {
+   "name": "email",
+   "type": "text"
+  },
+  {
+   "name": "address",
+   "type": "text"
+  },
+  {
+   "name": "locality",
+   "type": "text"
+  },
+  {
+   "name": "notes",
+   "type": "text"
+  },
+  {
+   "name": "is_active",
+   "type": "boolean"
+  },
+  {
+   "name": "created_at",
+   "type": "timestamp with time zone"
+  },
+  {
+   "name": "updated_at",
+   "type": "timestamp with time zone"
+  },
+  {
+   "name": "deleted_at",
+   "type": "timestamp with time zone"
+  }
+ ],
+ "sync_receipts": [
+  {
+   "name": "id",
+   "type": "uuid"
+  },
+  {
+   "name": "owner_id",
+   "type": "uuid"
+  },
+  {
+   "name": "operation_id",
+   "type": "uuid"
+  },
+  {
+   "name": "entity_type",
+   "type": "text"
+  },
+  {
+   "name": "entity_id",
+   "type": "uuid"
+  },
+  {
+   "name": "operation_type",
+   "type": "text"
+  },
+  {
+   "name": "status",
+   "type": "text"
+  },
+  {
+   "name": "server_version",
+   "type": "text"
+  },
+  {
+   "name": "request",
+   "type": "jsonb"
+  },
+  {
+   "name": "response",
+   "type": "jsonb"
+  },
+  {
+   "name": "created_at",
+   "type": "timestamp with time zone"
+  }
+ ]
+}

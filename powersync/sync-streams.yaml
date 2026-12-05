@@ -1,0 +1,58 @@
+# Sync Streams PowerSync — édition 3 — miroir de lecture de la boutique.
+# Généré depuis le schéma réel (test/fixtures/postgres_schema.json).
+# Règle unique : chaque requête est filtrée sur le compte authentifié
+# (auth.user_id() = `sub` du JWT Supabase). Les tables enfants portent leur
+# propre owner_id, garanti identique au parent par les clés étrangères
+# composites (owner_id, parent_id) des migrations : aucune jointure requise.
+# À coller dans le tableau de bord PowerSync (Sync Streams). Vérifié par
+# test/unit/powersync_schema_test.dart.
+config:
+  edition: 3
+streams:
+  shop_profile:
+    auto_subscribe: true
+    queries:
+      - SELECT * FROM profiles WHERE id = auth.user_id()
+      - SELECT * FROM business_settings WHERE owner_id = auth.user_id()
+  catalogue:
+    auto_subscribe: true
+    queries:
+      - SELECT * FROM product_categories WHERE owner_id = auth.user_id()
+      - SELECT * FROM product_units WHERE owner_id = auth.user_id()
+      - SELECT * FROM products WHERE owner_id = auth.user_id()
+      - SELECT * FROM product_variants WHERE owner_id = auth.user_id()
+  stock:
+    auto_subscribe: true
+    queries:
+      - SELECT * FROM stock_balances WHERE owner_id = auth.user_id()
+      - SELECT * FROM stock_movements WHERE owner_id = auth.user_id()
+      - SELECT * FROM inventory_sessions WHERE owner_id = auth.user_id()
+      - SELECT * FROM inventory_items WHERE owner_id = auth.user_id()
+      - SELECT * FROM purchases WHERE owner_id = auth.user_id()
+      - SELECT * FROM purchase_items WHERE owner_id = auth.user_id()
+  sales:
+    auto_subscribe: true
+    queries:
+      - SELECT * FROM sales WHERE owner_id = auth.user_id()
+      - SELECT * FROM sale_items WHERE owner_id = auth.user_id()
+      - SELECT * FROM sale_returns WHERE owner_id = auth.user_id()
+      - SELECT * FROM sale_return_items WHERE owner_id = auth.user_id()
+      - SELECT * FROM payments WHERE owner_id = auth.user_id()
+  orders:
+    auto_subscribe: true
+    queries:
+      - SELECT * FROM orders WHERE owner_id = auth.user_id()
+      - SELECT * FROM order_items WHERE owner_id = auth.user_id()
+  customers:
+    auto_subscribe: true
+    queries:
+      - SELECT * FROM customers WHERE owner_id = auth.user_id()
+  expenses:
+    auto_subscribe: true
+    queries:
+      - SELECT * FROM expense_categories WHERE owner_id = auth.user_id()
+      - SELECT * FROM expenses WHERE owner_id = auth.user_id()
+  order_events:
+    auto_subscribe: true
+    queries:
+      - SELECT id, owner_id, entity_id AS order_id, action, actor_id, details ->> 'status' AS status, details ->> 'refund_amount' AS refund_amount, details ->> 'total_amount' AS total_amount, created_at FROM audit_logs WHERE owner_id = auth.user_id() AND entity_type = 'order' AND action != 'sync.accepted' AND action != 'sync.conflict'

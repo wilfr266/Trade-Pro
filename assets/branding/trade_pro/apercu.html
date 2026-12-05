@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TRADE PRO — Planche d'identité</title>
+<style>
+  :root { --navy:#172B4D; --green:#176B4D; --turq:#28A7A0; --gl:#E5F3EB; --bl:#EAF1FA; --bg:#F5F7FA; --text:#202B38; --muted:#5F6E82; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text); font: 14px/1.45 system-ui, "Segoe UI", Roboto, sans-serif; }
+  main { max-width: 1240px; margin: 0 auto; padding: 32px 16px 48px; }
+  h1 { font-size: 22px; margin: 0 0 4px; color: var(--navy); }
+  h2 { font-size: 13px; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); margin: 32px 0 12px; }
+  .grid { display: grid; gap: 16px; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); }
+  .tile { border-radius: 16px; padding: 24px; display: flex; align-items: center; justify-content: center; min-height: 180px; border: 1px solid #E5EAF0; }
+  .tile img { max-width: 100%; max-height: 150px; }
+  .white { background: #fff; } .navy { background: var(--navy); border-color: var(--navy); } .green { background: var(--green); border-color: var(--green); }
+  .check { background: repeating-conic-gradient(#e6e9ee 0% 25%, #fff 0% 50%) 50% / 20px 20px; }
+  .label { font-size: 12px; color: var(--muted); margin-top: 6px; }
+  .sizes { display: flex; align-items: flex-end; gap: 20px; flex-wrap: wrap; padding: 20px; border-radius: 16px; }
+  .icons { display: flex; gap: 28px; flex-wrap: wrap; align-items: flex-end; }
+  .icons figure { margin: 0; text-align: center; }
+  .shape { width: 96px; height: 96px; background: var(--navy); overflow: hidden; display: flex; align-items: center; justify-content: center; }
+  .shape img { width: 150%; height: 150%; }
+  .circle { border-radius: 50%; } .squircle { border-radius: 30%; } .rounded { border-radius: 18%; } .teardrop { border-radius: 50% 50% 50% 12%; }
+  .palette { display: grid; grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); gap: 12px; }
+  .swatch { border-radius: 12px; overflow: hidden; border: 1px solid #E5EAF0; background: #fff; }
+  .swatch div { height: 64px; } .swatch p { margin: 0; padding: 8px 10px; font-size: 12px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>TRADE PRO — planche d'identité</h1>
+  <p class="label">Tous les éléments ci-dessous sont les fichiers SVG livrés, affichés tels quels.</p>
+
+  <h2>Logo principal · horizontal · vertical (version couleur, fond clair)</h2>
+  <div class="grid">
+    <div><div class="tile white"><img src="svg/trade_pro_principal_couleur.svg" alt=""></div><div class="label">Principal</div></div>
+    <div><div class="tile white"><img src="svg/trade_pro_horizontal_couleur.svg" alt=""></div><div class="label">Horizontal</div></div>
+    <div><div class="tile white"><img src="svg/trade_pro_vertical_couleur.svg" alt=""></div><div class="label">Vertical</div></div>
+  </div>
+
+  <h2>Version claire (fonds sombres)</h2>
+  <div class="grid">
+    <div><div class="tile navy"><img src="svg/trade_pro_principal_claire.svg" alt=""></div><div class="label">Sur bleu nuit</div></div>
+    <div><div class="tile green"><img src="svg/trade_pro_horizontal_mono-claire.svg" alt=""></div><div class="label">Sur vert profond : monochrome clair (règle)</div></div>
+    <div><div class="tile navy"><img src="svg/trade_pro_vertical_claire.svg" alt=""></div><div class="label">Vertical sur bleu nuit</div></div>
+  </div>
+
+  <h2>Symbole seul · monochromes · transparence</h2>
+  <div class="grid">
+    <div><div class="tile white"><img src="svg/trade_pro_symbole_couleur.svg" alt=""></div><div class="label">Symbole couleur</div></div>
+    <div><div class="tile navy"><img src="svg/trade_pro_symbole_claire.svg" alt=""></div><div class="label">Symbole clair</div></div>
+    <div><div class="tile white"><img src="svg/trade_pro_horizontal_mono-sombre.svg" alt=""></div><div class="label">Monochrome sombre</div></div>
+    <div><div class="tile green"><img src="svg/trade_pro_horizontal_mono-claire.svg" alt=""></div><div class="label">Monochrome clair</div></div>
+    <div><div class="tile check"><img src="svg/trade_pro_principal_couleur.svg" alt=""></div><div class="label">Transparence (damier)</div></div>
+    <div><div class="tile check"><img src="svg/trade_pro_symbole_couleur.svg" alt=""></div><div class="label">Symbole transparent</div></div>
+  </div>
+
+  <h2>Petites tailles (symbole 64 · 48 · 32 · 24 px, puis symbole compact 24 · 16 px ; logo 40 · 24 px de haut)</h2>
+  <div class="sizes white" style="border:1px solid #E5EAF0">
+    <img src="svg/trade_pro_symbole_couleur.svg" width="64" alt="">
+    <img src="svg/trade_pro_symbole_couleur.svg" width="48" alt="">
+    <img src="svg/trade_pro_symbole_couleur.svg" width="32" alt="">
+    <img src="svg/trade_pro_symbole_couleur.svg" width="24" alt="">
+    <img src="svg/trade_pro_symbole_compact_couleur.svg" width="24" alt="" title="compact">
+    <img src="svg/trade_pro_symbole_compact_couleur.svg" width="16" alt="" title="compact">
+    <img src="svg/trade_pro_horizontal_couleur.svg" height="40" alt="">
+    <img src="svg/trade_pro_horizontal_couleur.svg" height="24" alt="">
+  </div>
+  <div class="sizes navy" style="margin-top:12px">
+    <img src="svg/trade_pro_symbole_claire.svg" width="64" alt="">
+    <img src="svg/trade_pro_symbole_claire.svg" width="48" alt="">
+    <img src="svg/trade_pro_symbole_claire.svg" width="32" alt="">
+    <img src="svg/trade_pro_symbole_claire.svg" width="24" alt="">
+    <img src="svg/trade_pro_symbole_compact_claire.svg" width="24" alt="" title="compact">
+    <img src="svg/trade_pro_symbole_compact_claire.svg" width="16" alt="" title="compact">
+    <img src="svg/trade_pro_horizontal_claire.svg" height="40" alt="">
+    <img src="svg/trade_pro_horizontal_claire.svg" height="24" alt="">
+  </div>
+
+  <h2>Icône Android (couche avant adaptative dans les masques courants · icône classique 48 dp)</h2>
+  <div class="icons">
+    <figure><div class="shape circle"><img src="android/ic_launcher_foreground.svg" alt=""></div><figcaption class="label">Cercle</figcaption></figure>
+    <figure><div class="shape squircle"><img src="android/ic_launcher_foreground.svg" alt=""></div><figcaption class="label">Squircle</figcaption></figure>
+    <figure><div class="shape rounded"><img src="android/ic_launcher_foreground.svg" alt=""></div><figcaption class="label">Carré arrondi</figcaption></figure>
+    <figure><div class="shape teardrop"><img src="android/ic_launcher_foreground.svg" alt=""></div><figcaption class="label">Goutte</figcaption></figure>
+    <figure><img src="svg/trade_pro_icone_arrondie.svg" width="96" alt=""><figcaption class="label">Icône carrée</figcaption></figure>
+    <figure><img src="android/ic_launcher_legacy.svg" width="48" alt=""><figcaption class="label">48 px</figcaption></figure>
+    <figure><img src="android/ic_launcher_legacy.svg" width="32" alt=""><figcaption class="label">32 px</figcaption></figure>
+    <figure><div class="shape circle" style="background:#3B4A5E"><img src="android/ic_launcher_monochrome.svg" alt=""></div><figcaption class="label">Icône à thème (Android 13)</figcaption></figure>
+  </div>
+
+  <h2>Palette officielle</h2>
+  <div class="palette">
+    <div class="swatch"><div style="background:#172B4D"></div><p><b>Bleu nuit</b><br>#172B4D · structure, confiance</p></div>
+    <div class="swatch"><div style="background:#176B4D"></div><p><b>Vert profond</b><br>#176B4D · commerce, croissance</p></div>
+    <div class="swatch"><div style="background:#28A7A0"></div><p><b>Turquoise</b><br>#28A7A0 · accent technologique</p></div>
+    <div class="swatch"><div style="background:#E5F3EB"></div><p><b>Vert clair</b><br>#E5F3EB</p></div>
+    <div class="swatch"><div style="background:#EAF1FA"></div><p><b>Bleu clair</b><br>#EAF1FA</p></div>
+    <div class="swatch"><div style="background:#F5F7FA"></div><p><b>Fond clair</b><br>#F5F7FA</p></div>
+    <div class="swatch"><div style="background:#202B38"></div><p><b>Texte principal</b><br>#202B38</p></div>
+    <div class="swatch"><div style="background:#758195"></div><p><b>Texte secondaire</b><br>#758195 (texte petit : #5F6E82)</p></div>
+  </div>
+</main>
+</body>
+</html>
